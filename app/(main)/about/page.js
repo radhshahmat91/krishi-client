@@ -1,14 +1,18 @@
 import Link from 'next/link';
 import { BadgeCheck, CreditCard, HandCoins, Leaf, MousePointerClick, ShoppingBasket, Truck } from 'lucide-react';
 import { SafeImage } from '@/components/ui';
+import PageHero3D from '@/components/PageHero3D';
 
 export const metadata = { title: 'About KrishiHaat — How it works' };
 
 export default function AboutPage() {
   return (
-    <div className="kh-container" style={{ padding: '56px 0 80px' }}>
-      <span className="kh-eyebrow">About KrishiHaat</span>
-      <h1 className="kh-heading" style={{ maxWidth: 760 }}>Cutting out the middlemen between Bangladeshi farmers and city buyers</h1>
+    <>
+      <PageHero3D
+        eyebrow="About KrishiHaat"
+        title="Cutting out the middlemen between Bangladeshi farmers and city buyers"
+      />
+      <div className="kh-container" style={{ padding: '48px 0 80px' }}>
       <p className="kh-subheading" style={{ fontSize: '1.06rem', maxWidth: 780 }}>
         Mangoes, lychees, aromatic rice, honey and river fish pass through three or four middlemen
         before they reach a city buyer. Farmers receive a low price, and buyers pay more for produce
@@ -67,6 +71,7 @@ export default function AboutPage() {
           <Link href="/register" className="btn-kh-outline">Sell Your Harvest</Link>
         </div>
       </div>
-    </div>
+      </div>
+    </>
   );
 }

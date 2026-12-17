@@ -6,6 +6,7 @@ import { ChevronLeft, ChevronRight, Search, SlidersHorizontal } from 'lucide-rea
 import { publicFetch } from '@/lib/api';
 import { CATEGORIES, DISTRICTS } from '@/lib/constants';
 import BatchCard from '@/components/BatchCard';
+import PageHero3D from '@/components/PageHero3D';
 import { CardSkeletonGrid, EmptyState } from '@/components/ui';
 
 function BatchesContent() {
@@ -50,13 +51,13 @@ function BatchesContent() {
   const totalPages = result?.totalPages || 1;
 
   return (
-    <div className="kh-container" style={{ padding: '52px 0 76px' }}>
-      <span className="kh-eyebrow">Pre-order before the harvest</span>
-      <h1 className="kh-heading">Harvest Batches</h1>
-      <p className="kh-subheading" style={{ marginBottom: 34 }}>
-        Every batch below is an upcoming harvest from a verified farmer group.
-        Reserve your kilograms now — we pick only what is sold.
-      </p>
+    <>
+      <PageHero3D
+        eyebrow="Pre-order before the harvest"
+        title="Harvest Batches"
+        subtitle="Every batch below is an upcoming harvest from a verified farmer group. Reserve your kilograms now — we pick only what is sold."
+      />
+      <div className="kh-container" style={{ padding: '44px 0 76px' }}>
 
       {/* Search / filter / sort (server-side) */}
       <form
@@ -141,10 +142,10 @@ function BatchesContent() {
           )}
         </>
       )}
-    </div>
+      </div>
+    </>
   );
 }
-
 export default function BatchesPage() {
   return (
     <Suspense fallback={<div className="kh-container" style={{ padding: '52px 0' }}><CardSkeletonGrid count={9} /></div>}>

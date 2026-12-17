@@ -7,6 +7,7 @@ import { Bot, Send, Sparkles, User } from 'lucide-react';
 import { apiFetch } from '@/lib/api';
 import { useSession } from '@/lib/auth-client';
 import { dashboardPathForRole } from '@/lib/constants';
+import PageHero3D from '@/components/PageHero3D';
 
 const SUGGESTIONS = [
   'I need 10 kg of good mango in Dhaka this month. What do you recommend?',
@@ -53,13 +54,13 @@ export default function AiAssistantPage() {
   };
 
   return (
-    <div className="kh-container" style={{ padding: '52px 0 80px', maxWidth: 880 }}>
-      <span className="kh-eyebrow"><Sparkles size={14} style={{ verticalAlign: -2 }} /> Powered by Google Gemini</span>
-      <h1 className="kh-heading">Harvest Assistant</h1>
-      <p className="kh-subheading" style={{ marginBottom: 32 }}>
-        Ask in English or Bangla. The assistant reads our live open batches before answering,
-        so its recommendations are real harvests you can pre-order today.
-      </p>
+    <>
+      <PageHero3D
+        eyebrow={<><Sparkles size={14} /> Powered by Google Gemini</>}
+        title="Harvest Assistant"
+        subtitle="Ask in English or Bangla. The assistant reads our live open batches before answering, so its recommendations are real harvests you can pre-order today."
+      />
+      <div className="kh-container" style={{ padding: '44px 0 80px', maxWidth: 880 }}>
 
       {!isPending && !user && (
         <div className="kh-card" style={{ padding: 30, textAlign: 'center' }}>
@@ -140,6 +141,7 @@ export default function AiAssistantPage() {
           </form>
         </div>
       )}
-    </div>
+      </div>
+    </>
   );
 }
