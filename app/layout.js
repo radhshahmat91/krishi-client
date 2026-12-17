@@ -13,7 +13,9 @@ const themeScript = `(function(){try{var t=localStorage.getItem('krishihaat-them
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>
+      {/* suppressHydrationWarning: browser extensions (e.g. Bitdefender's
+          bis_* attributes) inject attributes into <body> before React loads. */}
+      <body suppressHydrationWarning>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <LanguageProvider>{children}</LanguageProvider>
         <Toaster
