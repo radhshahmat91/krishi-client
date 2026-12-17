@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#e7f2df"/>
+  <circle cx="960" cy="150" r="90" fill="#f4c542" opacity="0.85"/>
+  <path d="M0 560 Q300 430 600 540 T1200 520 V800 H0 Z" fill="#7fb069"/>
+  <path d="M0 640 Q350 540 700 630 T1200 610 V800 H0 Z" fill="#2d6a4f"/>
+  <g fill="none" stroke="#1b4332" stroke-width="14" stroke-linecap="round">
+    <path d="M600 560 V360"/>
+    <path d="M600 430 C520 430 470 370 465 290 C545 295 600 350 600 430Z" fill="#40916c"/>
+    <path d="M600 390 C680 390 730 330 735 250 C655 255 600 310 600 390Z" fill="#52b788"/>
+  </g>
+  <text x="600" y="720" text-anchor="middle" font-family="Georgia, serif" font-size="54" fill="#ffffff">KrishiHaat</text>
+</svg>
