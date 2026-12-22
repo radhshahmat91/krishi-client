@@ -2,8 +2,8 @@
 
 Next.js (App Router) frontend for **KrishiHaat**, the farm-to-home harvest pre-order platform.
 
-- **Live URL:** TODO — add your deployed client URL here (e.g. `https://krishihaat.vercel.app`)
-- **Server repo:** TODO — link your KrishiHaat server GitHub repository
+- **Live URL:** https://krishi-client.vercel.app
+- **Server repo:** https://github.com/radhshahmat91/krishi-server
 
 ## Test accounts
 
